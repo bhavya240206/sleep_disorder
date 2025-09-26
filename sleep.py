@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1fPH7LHbtSlZOwMizyYy8ndo5NBL1Ewqu
 """
 
-!pip install streamlit
+
 
 import streamlit as st
 import pandas as pd
